@@ -1,0 +1,23 @@
+{
+  "browser": "chromium",
+
+  "timeouts": {
+    "pageLoad": 30000,
+    "action": 10000,
+    "expect": 10000
+  },
+
+  "otp": {
+    "retryCount": 10,
+    "retryDelay": 5000
+  },
+
+  "users": {
+    "defaultPassword": "Password@123"
+  },
+
+  "dashboard": {
+    "expectedTitle": "Saleshandy",
+    "expectedUrl": "/"
+  }
+}

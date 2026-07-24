@@ -1,0 +1,62 @@
+{
+  "personal": [
+    {
+      "question": "Please select your occupation",
+      "answer": "Freelancer"
+    },
+    {
+      "question": "What is your primary goal for using Saleshandy?",
+      "answer": "Generate Leads for my Business"
+    },
+    {
+      "question": "How would you use Saleshandy?",
+      "answer": "Cold Outreach"
+    },
+    {
+      "question": "How many emails are you likely to send every month?",
+      "answer": "0 - 30K"
+    },
+    {
+      "question": "How did you find us?",
+      "answer": "Google"
+    }
+  ],
+
+  "business": [
+    {
+      "question": "What is your primary goal for using Saleshandy?",
+      "answer": "Generate B2B Leads / Book Meetings"
+    },
+    {
+      "question": "Have you used a cold outreach tool like Saleshandy before?",
+      "answer": "Yes, I have"
+    },
+    {
+      "question": "How would you use Saleshandy?",
+      "answer": "Cold Outreach"
+    },
+    {
+      "question": "How did you find us?",
+      "answer": "Linkedin"
+    }
+  ],
+
+  "client": [
+    {
+      "question": "What type of agency are you?",
+      "answer": "Lead Generation Agency"
+    },
+    {
+      "question": "How many clients do you serve?",
+      "answer": "0 - 5"
+    },
+    {
+      "question": "How many emails are you likely to send every month?",
+      "answer": "0 - 30K"
+    },
+    {
+      "question": "How did you find us?",
+      "answer": "Linkedin"
+    }
+  ]
+}

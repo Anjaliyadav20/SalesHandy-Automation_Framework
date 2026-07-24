@@ -1,0 +1,37 @@
+{
+  "name": "saleshandy-playwright-framework",
+  "version": "1.0.0",
+  "description": "Saleshandy Automation Framework using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:business": "playwright test --grep @business",
+    "test:personal": "playwright test --grep @personal",
+    "test:client": "playwright test --grep @client",
+    "test:signup": "playwright test tests/signup",
+    "test:login": "playwright test tests/login",
+    "test:dashboard": "playwright test tests/dashboard",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "saleshandy",
+    "javascript",
+    "qa"
+  ],
+  "author": "Ankit Verma",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "dotenv": "^16.4.7",
+    "faker": "^5.5.3"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "googleapis": "^173.0.0",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.7.2"
+  }
+}
