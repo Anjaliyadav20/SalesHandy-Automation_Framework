@@ -6,9 +6,7 @@ class DashboardPage extends BasePage {
     constructor(page) {
         super(page);
 
-        // ===============================
         // Common Dashboard Locators
-        // ===============================
 
         this.sequenceHeading = page.getByRole('heading', {
             name: /^Sequence$/i
@@ -18,9 +16,7 @@ class DashboardPage extends BasePage {
             name: /Settings/i
         });
 
-        // ===============================
         // Business Dashboard Locators
-        // ===============================
 
         this.createSequenceButton = page.getByRole('button', {
             name: /Create Sequence/i
@@ -32,10 +28,9 @@ class DashboardPage extends BasePage {
 
         this.searchBox = page.getByPlaceholder('Search here...');
 
-        // ===============================
+    
         // Personal Dashboard Locators
-        // (Add more after inspecting dashboard)
-        // ===============================
+    
         // Welcome Popup
         this.letsStartButton = page.getByRole('button', {
             name: "Let's Start"
@@ -46,16 +41,9 @@ class DashboardPage extends BasePage {
         });
 
 
-        // ===============================
-        // Client Dashboard Locators
-        // (Add more after inspecting dashboard)
-        // ===============================
-
     }
 
-    // ===================================================
     // Common Entry Method
-    // ===================================================
 
     async validateDashboard(accountType) {
 
@@ -78,9 +66,7 @@ class DashboardPage extends BasePage {
         }
     }
 
-    // ===================================================
     // Business Dashboard
-    // ===================================================
 
     async validateBusinessDashboard() {
 
@@ -100,9 +86,7 @@ class DashboardPage extends BasePage {
         console.log("✅ Business Dashboard Verified");
     }
 
-    // ===================================================
     // Personal Dashboard
-    // ===================================================
 
     async closeWelcomePopup() {
 
@@ -138,10 +122,7 @@ class DashboardPage extends BasePage {
         console.log("✅ Personal Dashboard Loaded");
 
     }
-
-    // ===================================================
     // Client Dashboard
-    // ===================================================
 
     async validateClientDashboard() {
 

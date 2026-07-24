@@ -25,7 +25,6 @@ class OTPHelper {
                 console.log(body);
 
                 // Remove HTML tags
-                // Remove HTML tags
                 const plainText = body.replace(/<[^>]+>/g, " ");
 
                 // Convert multiple spaces/newlines into a single space

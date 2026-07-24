@@ -8,26 +8,21 @@ class OnboardingPage extends BasePage {
     constructor(page) {
         super(page);
 
-        // ===========================
         // Account Type
-        // ===========================
 
         this.accountOptions = page.locator('.radio-container label');
 
         this.clientOption = this.accountOptions.nth(0);
         this.businessOption = this.accountOptions.nth(1);
         this.personalOption = this.accountOptions.nth(2);
-
-        // ===========================
+      
         // Buttons
-        // ===========================
-
         // Arrow button used after every question
         this.nextArrow = page.locator('button').filter({
             has: page.locator('img')
         }).last();
 
-        // Finish button (if any)
+     
         this.finishButton = page.getByRole('button', {
             name: /finish|done|get started/i
         });
@@ -39,9 +34,9 @@ class OnboardingPage extends BasePage {
 
     }
 
-    // ==========================================
+  
     // Select Account Type
-    // ==========================================
+  
 
     async selectAccountType(type) {
 
@@ -71,9 +66,7 @@ class OnboardingPage extends BasePage {
 
     }
 
-    // ==========================================
     // Select Answer
-    // ==========================================
 
     async selectAnswer(answer) {
 
@@ -85,9 +78,7 @@ class OnboardingPage extends BasePage {
 
     }
 
-    // ==========================================
     // Next Arrow
-    // ==========================================
 
     async clickNextArrow() {
 
@@ -98,9 +89,7 @@ class OnboardingPage extends BasePage {
 
     }
 
-    // ==========================================
     // Let's Start
-    // ==========================================
 
     async clickLetsStart() {
 
@@ -112,9 +101,7 @@ class OnboardingPage extends BasePage {
 
     }
 
-    // ==========================================
     // Complete Onboarding
-    // ==========================================
 
     async completeOnboarding(accountType) {
 

@@ -32,9 +32,11 @@ module.exports = defineConfig({
 
     headless: process.env.HEADLESS === 'true',
 
-    viewport: {
-      width: 1636,
-      height: 864
+    // Open browser in maximized mode
+    viewport: null,
+
+    launchOptions: {
+      args: ['--start-maximized']
     },
 
     ignoreHTTPSErrors: true,
