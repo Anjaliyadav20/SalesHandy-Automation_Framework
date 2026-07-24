@@ -1,9 +1,9 @@
 {
   "business": {
     "accountType": "business",
-    "firstName": "kasn",
+    "firstName": "BusinessTest",
     "lastName": "User",
-    "email": "Roshjain@gmail.com",
+    "email": "RoshBusiness@gmail.com",
     "phone": "",
     "password": "Password@123",
     "storageState": "auth/business.json"
@@ -11,19 +11,19 @@
 
   "personal": {
     "accountType": "personal",
-    "firstName": "robhaddds",
-    "lastName": "ridh",
-    "email": "harshitajain@gmail.com",
+    "firstName": "personalTest",
+    "lastName": "User",
+    "email": "RoshPersonal@gmail.com",
     "phone": "",
-    "password": "Personal@2003",
+    "password": "Personal@123",
     "storageState": "auth/personal.json"
   },
 
   "client": {
     "accountType": "client",
-    "firstName": "ranhjsdsa",
+    "firstName": "clientTest",
     "lastName": "User",
-    "email": "priyanirma@gmail.com",
+    "email": "RoshClient@gmail.com",
     "phone": "",
     "password": "Password@123",
     "storageState": "auth/client.json"
