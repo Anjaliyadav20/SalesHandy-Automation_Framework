@@ -32,13 +32,6 @@ module.exports = defineConfig({
 
     headless: process.env.HEADLESS === 'true',
 
-    // Open browser in maximized mode
-    viewport: null,
-
-    launchOptions: {
-      args: ['--start-maximized']
-    },
-
     ignoreHTTPSErrors: true,
 
     actionTimeout: 15000,
@@ -53,16 +46,16 @@ module.exports = defineConfig({
   },
 
   projects: [
-
     {
       name: 'chromium',
-
       use: {
-        ...devices['Desktop Chrome']
+        browserName: 'chromium',
+        viewport: null,
+        launchOptions: {
+          args: ['--start-maximized']
+        }
       }
-
     }
-
   ]
 
 });
