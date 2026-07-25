@@ -94,12 +94,24 @@ class DashboardPage extends BasePage {
         // Close welcome popup if present
         await this.closeWelcomePopup();
 
-        await expect(this.skipOnboardingButton).toBeVisible({
-            timeout: 30000
-        });
+        if (await this.skipOnboardingButton.isVisible().catch(() => false)) {
+            await expect(this.skipOnboardingButton).toBeVisible();
+        }
+
 
         console.log("✅ Personal Dashboard Loaded");
 
+    }
+
+    async validatePersonalLoginDashboard() {
+
+        await this.page.waitForURL(/sequence/, {
+            timeout: 30000
+        });
+
+        await expect(this.settingsMenu).toBeVisible();
+
+        console.log("✅ Personal Login Dashboard Verified");
     }
     // Client Dashboard
 

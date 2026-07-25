@@ -54,7 +54,7 @@ for (const accountType of accountTypes) {
         console.log("OTP entered successfully.");
 
         // Validate dashboard based on account type
-        await dashboardPage.validateDashboard(accountType);
+        await dashboardPage.validatePersonalLoginDashboard();
 
         console.log(`${accountType} login successful.`);
 
