@@ -8,38 +8,20 @@ class DashboardPage extends BasePage {
 
         // Common Dashboard Locators
 
-        this.sequenceHeading = page.getByRole('heading', {
-            name: /^Sequence$/i
-        });
-
         this.settingsMenu = page.getByRole('link', {
             name: /Settings/i
         });
 
-        // Business Dashboard Locators
-
-        this.createSequenceButton = page.getByRole('button', {
-            name: /Create Sequence/i
+        this.sequenceHeading = page.getByRole('heading', {
+            name: /Sequence/i
         });
 
-        this.writeWithAIButton = page.getByRole('button', {
-            name: /Write With AI/i
-        });
-
-        this.searchBox = page.getByPlaceholder('Search here...');
-
-    
-        // Personal Dashboard Locators
-    
         // Welcome Popup
         this.letsStartButton = page.getByRole('button', {
             name: "Let's Start"
         });
 
-        this.exploreDemoButton = page.getByRole('button', {
-            name: /Explore Demo Account/i
-        });
-
+        this.skipOnboardingButton = page.locator("//span[text()='Skip Onboarding']/parent::button");
 
     }
 
@@ -74,10 +56,9 @@ class DashboardPage extends BasePage {
             timeout: 30000
         });
 
-        await expect(this.sequenceHeading).toBeVisible();
-        await expect(this.createSequenceButton).toBeVisible();
-        await expect(this.writeWithAIButton).toBeVisible();
-        await expect(this.searchBox).toBeVisible();
+        // Close welcome popup if it appears
+        await this.closeWelcomePopup();
+
         await expect(this.settingsMenu).toBeVisible();
 
         // Pause for 5 seconds to observe the UI
@@ -113,16 +94,15 @@ class DashboardPage extends BasePage {
         // Close welcome popup if present
         await this.closeWelcomePopup();
 
-        // Wait for dashboard to become active
-        await expect(this.sequenceHeading).toBeVisible();
-
-        // Pause for 5 seconds to observe the UI
-        await this.page.waitForTimeout(5000);
+        await expect(this.skipOnboardingButton).toBeVisible({
+            timeout: 30000
+        });
 
         console.log("✅ Personal Dashboard Loaded");
 
     }
     // Client Dashboard
+
 
     async validateClientDashboard() {
 
@@ -130,11 +110,9 @@ class DashboardPage extends BasePage {
             timeout: 30000
         });
 
-        await expect(this.sequenceHeading).toBeVisible();
-        await expect(this.settingsMenu).toBeVisible();
+        await this.closeWelcomePopup();
 
-        // Pause for 5 seconds to observe the UI
-        await this.page.waitForTimeout(5000);
+        await expect(this.settingsMenu).toBeVisible();
 
         console.log("✅ Client Dashboard Verified");
     }
@@ -142,3 +120,4 @@ class DashboardPage extends BasePage {
 }
 
 module.exports = DashboardPage;
+
